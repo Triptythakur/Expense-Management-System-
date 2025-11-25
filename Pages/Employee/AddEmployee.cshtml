@@ -1,0 +1,166 @@
+﻿@page
+@model Expense_Management.Pages.Employee.AddEmployeeModel
+@{
+}
+
+
+@Html.Partial("_Message")
+<div class="container">
+    <link href="https://unpkg.com/gijgo@1.9.14/css/gijgo.min.css" rel="stylesheet" type="text/css" enctype="multipart/form-data" />
+<h1 class="mb-3 text-warning">Add Employee</h1>
+    <form method="post" class="row g-3 " enctype="multipart/form-data">
+    <div class="col-md-12">
+       
+        <label for="Name" class="form-label text-warning">Name</label>
+
+        @Html.TextBoxFor(x => x.Name, new { placeholder = "Name", @class = "form-control border-warning bg-secondary" })
+        @Html.ValidationMessageFor(x => x.Name)
+    </div>
+    <div class="col-md-6">
+        
+        <label for="Email" class="form-label text-warning">Email</label>
+
+        @Html.TextBoxFor(x => x.Email, new { placeholder = "Email", @class = "form-control border-warning bg-secondary" })
+        @Html.ValidationMessageFor(x => x.Email)
+    </div>
+    <div class="col-6">
+       
+        <label for="Password" class="form-label text-warning">Password</label>
+
+        @Html.PasswordFor(x => x.Password, new { placeholder = "Password", @class = "form-control border-warning bg-secondary" })
+        @Html.ValidationMessageFor(x => x.Password)
+    </div>
+    <div class="col-6">
+        
+        <label for="box" class="form-label text-warning ">Select</label>
+
+        @Html.DropDownListFor(x => x.Department, new SelectList(Model.StatusList), "Select Department", new { @class = "form-control border-warning bg-secondary" })
+        @Html.ValidationMessageFor(x => x.Department)
+    </div>
+    <div class="col-md-6">
+        
+            <label for="Phone" class="form-label text-warning">Phone</label>
+
+            @Html.TextBoxFor(x => x.Phone, new { placeholder = "Phone Number", @class = "form-control border-warning bg-secondary" })
+            @Html.ValidationMessageFor(x => x.Phone)
+
+    </div>
+    <div class="col-md-4">
+            <label for="profile-pic" class="form-label text-warning">Profile Pic</label>
+
+
+            <input type="file" id="profile-pic" name="ProfilePic" class = "form-control border-warning bg-secondary" />
+        
+    </div>
+    <div class="col-md-2">
+            <label for="datepicker" class="form-label  text-warning">Date Of Birth</label>
+            @Html.TextBoxFor(x => x.DOB, new { placeholder = "DOB", @class = "form-control border-warning bg-secondary", id = "datepicker", width = "150", })
+           
+            @Html.ValidationMessageFor(x => x.DOB)
+
+        </div>
+   
+    <div class="col-12">
+        <button type="submit" class="btn btn-dark text-secondary" onclick="SubmitForm()">Add</button>
+    </div>
+</form>
+</div>
+@section scripts {
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+
+    <script src="~/js/jquery.blockUI.js"></script>
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="https://unpkg.com/gijgo@1.9.14/js/gijgo.min.js" type="text/javascript"></script>
+    <script type="text/javascript">
+
+
+
+         function SubmitForm() {
+
+             $.blockUI();
+
+           $('form').submit();
+
+        }
+
+
+
+    </script>
+    <script>
+        $('#datepicker').datepicker(
+               
+        );
+
+    </script>
+
+}
+@*
+@Html.Partial("_Message")
+<link href="https://unpkg.com/gijgo@1.9.14/css/gijgo.min.css" rel="stylesheet" type="text/css" />
+<form method="post" enctype="multipart/form-data" class="bg-dark text-white p-4 rounded">
+    <div class="mb-3">
+        <label for="Name" class="form-label">Name</label>
+      
+        @Html.TextBoxFor(x => x.Name , new{placeholder = "Name", @class = "form-control"})
+        @Html.ValidationMessageFor(x => x.Name)
+
+    </div>
+    
+    <div class="mb-3">
+        <label for="Email" class="form-label">Email</label>
+    
+        @Html.TextBoxFor(x => x.Email, new { placeholder = "Email", @class = "form-control" })
+        @Html.ValidationMessageFor(x=>x.Email)
+    </div>
+    <div class="mb-3">
+        <label for="Password" class="form-label">Password</label>
+       
+        @Html.PasswordFor(x => x.Password, new { placeholder = "Password", @class = "form-control" })
+        @Html.ValidationMessageFor(x => x.Password)
+    </div>
+    
+    <div class="mb-3">
+        <label for="box" class="form-label">Select</label>
+
+        @Html.DropDownListFor(x => x.Department, new SelectList(Model.StatusList), "Select Department", new { @class = "form-control" })
+        @Html.ValidationMessageFor(x=>x.Department )
+    </div>
+    
+   
+    <div class="mb-3">
+        <label for="profile-pic" class="form-label">Profile Pic</label>
+       
+        
+        <input type="file" id="profile-pic" name="ProfilePic"/>
+    </div>
+    
+
+   
+    <button type="submit" class="btn btn-primary" onclick = "SubmitForm()" >Submit</button>
+</form>
+
+@section scripts{
+	<script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+	<script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+   
+    <script src="~/js/jquery.blockUI.js"></script>
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="https://unpkg.com/gijgo@1.9.14/js/gijgo.min.js" type="text/javascript"></script>
+    <script type="text/javascript">
+
+
+       
+         function SubmitForm() {
+           
+             $.blockUI();
+
+           $('form').submit();
+            
+        }
+
+        
+       
+    </script>
+   
+}*@

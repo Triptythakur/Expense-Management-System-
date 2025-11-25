@@ -1,0 +1,23 @@
+10 | 2025-05-05 22:21:24.7175 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+17 | 2025-05-05 22:22:35.1110 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.AddEmployee | Entered AddEmployee method.
+17 | 2025-05-05 22:22:35.1110 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetByEmployeeEmail | Fetching employee by email: g000009j@gmail.com
+17 | 2025-05-05 22:22:35.1924 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+17 | 2025-05-05 22:22:35.3699 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+17 | 2025-05-05 22:22:36.2636 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetByEmployeeEmail | Employee fetched by email.
+17 | 2025-05-05 22:22:36.2636 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetByEmployeeName | Fetching employee by name: Vrinda121****
+17 | 2025-05-05 22:22:36.2636 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+17 | 2025-05-05 22:22:36.2636 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+17 | 2025-05-05 22:22:36.3381 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetByEmployeeName | Employee fetched by name.
+17 | 2025-05-05 22:22:36.3381 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+17 | 2025-05-05 22:22:36.3381 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+17 | 2025-05-05 22:22:36.4191 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.AddEmployee | Employee added successfully: CoreLayer.BussinessObject.EmployeeInfo
+17 | 2025-05-05 22:22:36.4191 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnPost | POST: AddEmployee attempted for 'Vrinda121****' by System.
+17 | 2025-05-05 22:22:36.4191 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnPost | AddEmployee SUCCESS: Submitted Successfully!
+17 | 2025-05-05 22:22:36.5231 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet started.
+17 | 2025-05-05 22:22:36.5231 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Calling GetAllEmployee from IDataService.
+17 | 2025-05-05 22:22:36.5382 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | Fetching all employees.
+17 | 2025-05-05 22:22:36.5382 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+17 | 2025-05-05 22:22:36.5382 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+17 | 2025-05-05 22:22:36.5630 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | All employees fetched.
+17 | 2025-05-05 22:22:36.5630 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Retrieved 18 employees.
+17 | 2025-05-05 22:22:36.5667 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet completed.

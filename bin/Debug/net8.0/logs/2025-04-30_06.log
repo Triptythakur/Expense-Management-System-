@@ -1,0 +1,22 @@
+11 | 2025-04-30 11:31:08.3894 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | calling list onget method
+11 | 2025-04-30 11:31:08.9173 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Exicute list onget method
+6 | 2025-04-30 11:33:37.1963 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | calling list onget method
+6 | 2025-04-30 11:33:37.7917 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Exicute list onget method
+10 | 2025-04-30 11:39:31.2352 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | calling list onget method
+10 | 2025-04-30 11:39:31.8641 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Exicute list onget method
+7 | 2025-04-30 11:40:41.1161 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | calling list onget method
+7 | 2025-04-30 11:40:41.4755 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Exicute list onget method
+15 | 2025-04-30 11:40:59.2749 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | calling list onget method
+15 | 2025-04-30 11:40:59.4825 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Exicute list onget method
+27 | 2025-04-30 11:50:00.8375 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | calling list onget method
+27 | 2025-04-30 11:50:01.2156 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Exicute list onget method
+5 | 2025-04-30 11:50:53.2608 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | calling list onget method
+5 | 2025-04-30 11:50:53.6564 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Exicute list onget method
+7 | 2025-04-30 11:51:03.9948 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | calling list onget method
+7 | 2025-04-30 11:51:03.9948 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Exicute list onget method
+7 | 2025-04-30 11:51:14.1273 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | calling list onget method
+7 | 2025-04-30 11:51:14.1308 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Exicute list onget method
+10 | 2025-04-30 11:51:44.3968 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnPost | OnPost called - Saving new expense category.
+10 | 2025-04-30 11:51:44.4710 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnPost | Audit: Expense category added - Title: TRipsdv, FileName: 943b2a0a-1e76-49fe-93d5-22acb4dc7593_E (1).png
+11 | 2025-04-30 11:51:46.5995 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | calling list onget method
+11 | 2025-04-30 11:51:46.6227 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Exicute list onget method

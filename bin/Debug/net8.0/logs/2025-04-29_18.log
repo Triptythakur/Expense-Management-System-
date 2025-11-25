@@ -1,0 +1,4 @@
+9 | 2025-04-30 00:22:51.8752 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | OnGet called - Fetching IsBillMandatoryList
+9 | 2025-04-30 00:22:51.8853 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | Audit: User accessed AddExpenseCategory page.
+9 | 2025-04-30 00:23:13.7018 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnPost | OnPost called - Saving new expense category.
+9 | 2025-04-30 00:23:15.4800 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnPost | Audit: Expense category added - Title: ytuidifnfhfh, FileName: 034695fd-0110-4cd8-9707-e7d7bf99cebf_Untitled design (2).png

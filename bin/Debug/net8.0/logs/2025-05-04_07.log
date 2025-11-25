@@ -1,0 +1,176 @@
+5 | 2025-05-04 12:42:05.2367 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+7 | 2025-05-04 12:44:13.3729 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+14 | 2025-05-04 12:45:07.0148 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+13 | 2025-05-04 12:46:30.0406 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+7 | 2025-05-04 12:50:49.2936 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+14 | 2025-05-04 12:52:38.7484 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+10 | 2025-05-04 12:56:11.3623 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+14 | 2025-05-04 12:56:48.2417 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+14 | 2025-05-04 12:59:01.2251 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+13 | 2025-05-04 13:00:25.9476 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+7 | 2025-05-04 13:07:50.3971 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+14 | 2025-05-04 13:08:47.1636 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+11 | 2025-05-04 13:10:10.7230 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+10 | 2025-05-04 13:10:39.3461 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+7 | 2025-05-04 13:11:01.5368 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DepartmentListModel.LogMessage | Calling list OnGet method
+7 | 2025-05-04 13:11:01.5958 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDepartment | Fetching all departments.
+7 | 2025-05-04 13:11:01.7342 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+7 | 2025-05-04 13:11:01.9809 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+7 | 2025-05-04 13:11:02.7268 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDepartment | Departments fetched.
+7 | 2025-05-04 13:11:02.7268 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DepartmentListModel.LogMessage | Executed list OnGet method
+5 | 2025-05-04 13:11:24.6777 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet started.
+5 | 2025-05-04 13:11:24.6777 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Calling GetAllEmployee from IDataService.
+5 | 2025-05-04 13:11:24.6777 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | Fetching all employees.
+5 | 2025-05-04 13:11:24.6777 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-04 13:11:24.6777 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-04 13:11:24.8181 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | All employees fetched.
+5 | 2025-05-04 13:11:24.8181 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Retrieved 6 employees.
+5 | 2025-05-04 13:11:24.8181 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet completed.
+5 | 2025-05-04 13:11:24.9323 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+5 | 2025-05-04 13:11:24.9323 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\2080a5e5-87e4-4932-90eb-965dde704df8_blog-1.jpg
+10 | 2025-05-04 13:11:24.9421 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+10 | 2025-05-04 13:11:24.9421 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\835cc3f5-aeed-4a99-b168-b5b7c3922c7a_E (1).png
+14 | 2025-05-04 13:11:24.9421 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+14 | 2025-05-04 13:11:24.9421 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\58bfbba2-7cdb-452e-b07f-291d6029ce5e_E (1).png
+9 | 2025-05-04 13:11:24.9763 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+9 | 2025-05-04 13:11:24.9763 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\7fd6b20b-e0f7-4ec9-89b0-e2d3203378d3_carousel-2.jpg
+5 | 2025-05-04 13:11:24.9763 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+10 | 2025-05-04 13:11:25.0415 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+9 | 2025-05-04 13:11:25.0415 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+14 | 2025-05-04 13:11:25.0415 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+5 | 2025-05-04 13:11:25.0802 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+5 | 2025-05-04 13:11:25.0824 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\1f078670-c064-42fb-9d79-32b7d8a5d7ee_hans-isaacson-yVOm1nuFn9A-unsplash.jpg
+9 | 2025-05-04 13:11:25.0824 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+9 | 2025-05-04 13:11:25.1099 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\fa340761-395a-4cfb-94b0-37999c0ecd8c_E (1).png
+5 | 2025-05-04 13:11:25.1305 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+9 | 2025-05-04 13:11:25.1305 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+5 | 2025-05-04 13:11:29.6520 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet started.
+5 | 2025-05-04 13:11:29.6520 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Calling GetAllEmployee from IDataService.
+5 | 2025-05-04 13:11:29.6520 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | Fetching all employees.
+5 | 2025-05-04 13:11:29.6520 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-04 13:11:29.6739 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-04 13:11:29.8028 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | All employees fetched.
+5 | 2025-05-04 13:11:29.8028 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Retrieved 6 employees.
+5 | 2025-05-04 13:11:29.8028 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet completed.
+5 | 2025-05-04 13:11:29.8356 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+9 | 2025-05-04 13:11:29.8356 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+9 | 2025-05-04 13:11:29.8356 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\58bfbba2-7cdb-452e-b07f-291d6029ce5e_E (1).png
+5 | 2025-05-04 13:11:29.8356 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\835cc3f5-aeed-4a99-b168-b5b7c3922c7a_E (1).png
+5 | 2025-05-04 13:11:29.8356 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+9 | 2025-05-04 13:11:29.8356 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+5 | 2025-05-04 13:11:29.8356 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+5 | 2025-05-04 13:11:29.8356 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\1f078670-c064-42fb-9d79-32b7d8a5d7ee_hans-isaacson-yVOm1nuFn9A-unsplash.jpg
+9 | 2025-05-04 13:11:29.8356 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+9 | 2025-05-04 13:11:29.8487 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\fa340761-395a-4cfb-94b0-37999c0ecd8c_E (1).png
+9 | 2025-05-04 13:11:29.8487 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+5 | 2025-05-04 13:11:29.8487 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+10 | 2025-05-04 13:11:29.8356 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+10 | 2025-05-04 13:11:29.9229 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\7fd6b20b-e0f7-4ec9-89b0-e2d3203378d3_carousel-2.jpg
+10 | 2025-05-04 13:11:29.9975 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+21 | 2025-05-04 13:11:30.1277 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+21 | 2025-05-04 13:11:30.1277 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\2080a5e5-87e4-4932-90eb-965dde704df8_blog-1.jpg
+21 | 2025-05-04 13:11:30.1294 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+5 | 2025-05-04 13:11:33.4461 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+5 | 2025-05-04 13:11:33.4461 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+5 | 2025-05-04 13:11:33.4461 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.
+5 | 2025-05-04 13:11:33.4461 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-04 13:11:33.4576 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-04 13:11:33.5488 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Fetched all employee records.
+5 | 2025-05-04 13:11:33.5510 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Executed list OnGet method successfully. Total records fetched: 12
+5 | 2025-05-04 13:11:33.5510 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: Fetched 12 records from employee expense categories.
+9 | 2025-05-04 13:11:34.6412 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DepartmentListModel.LogMessage | Calling list OnGet method
+9 | 2025-05-04 13:11:34.6412 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDepartment | Fetching all departments.
+9 | 2025-05-04 13:11:34.6412 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+9 | 2025-05-04 13:11:34.6471 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+9 | 2025-05-04 13:11:34.6897 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDepartment | Departments fetched.
+9 | 2025-05-04 13:11:34.6897 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DepartmentListModel.LogMessage | Executed list OnGet method
+10 | 2025-05-04 13:11:37.5982 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet started.
+10 | 2025-05-04 13:11:37.5982 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Calling GetAllEmployee from IDataService.
+10 | 2025-05-04 13:11:37.5982 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | Fetching all employees.
+10 | 2025-05-04 13:11:37.5982 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+10 | 2025-05-04 13:11:37.6146 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+10 | 2025-05-04 13:11:37.6939 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | All employees fetched.
+10 | 2025-05-04 13:11:37.6939 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Retrieved 6 employees.
+10 | 2025-05-04 13:11:37.6939 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet completed.
+5 | 2025-05-04 13:11:37.7258 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+5 | 2025-05-04 13:11:37.7258 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\2080a5e5-87e4-4932-90eb-965dde704df8_blog-1.jpg
+5 | 2025-05-04 13:11:37.7258 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+5 | 2025-05-04 13:11:37.7431 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+9 | 2025-05-04 13:11:37.7431 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+10 | 2025-05-04 13:11:37.7431 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+9 | 2025-05-04 13:11:37.7431 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\835cc3f5-aeed-4a99-b168-b5b7c3922c7a_E (1).png
+5 | 2025-05-04 13:11:37.7431 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\58bfbba2-7cdb-452e-b07f-291d6029ce5e_E (1).png
+10 | 2025-05-04 13:11:37.7431 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\fa340761-395a-4cfb-94b0-37999c0ecd8c_E (1).png
+9 | 2025-05-04 13:11:37.7431 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+10 | 2025-05-04 13:11:37.7431 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+5 | 2025-05-04 13:11:37.7431 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+9 | 2025-05-04 13:11:37.7431 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+9 | 2025-05-04 13:11:37.7431 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\1f078670-c064-42fb-9d79-32b7d8a5d7ee_hans-isaacson-yVOm1nuFn9A-unsplash.jpg
+9 | 2025-05-04 13:11:37.7717 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+14 | 2025-05-04 13:11:37.8224 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+14 | 2025-05-04 13:11:37.8224 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\7fd6b20b-e0f7-4ec9-89b0-e2d3203378d3_carousel-2.jpg
+14 | 2025-05-04 13:11:37.8392 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+9 | 2025-05-04 13:11:43.5490 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet started.
+9 | 2025-05-04 13:11:43.5539 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Calling GetAllEmployee from IDataService.
+9 | 2025-05-04 13:11:43.5539 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | Fetching all employees.
+9 | 2025-05-04 13:11:43.5539 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+9 | 2025-05-04 13:11:43.5929 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+9 | 2025-05-04 13:11:43.6453 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | All employees fetched.
+9 | 2025-05-04 13:11:43.6453 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Retrieved 6 employees.
+9 | 2025-05-04 13:11:43.6453 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet completed.
+9 | 2025-05-04 13:11:43.6837 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+10 | 2025-05-04 13:11:43.6837 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+9 | 2025-05-04 13:11:43.6837 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\835cc3f5-aeed-4a99-b168-b5b7c3922c7a_E (1).png
+10 | 2025-05-04 13:11:43.6837 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\2080a5e5-87e4-4932-90eb-965dde704df8_blog-1.jpg
+10 | 2025-05-04 13:11:43.6837 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+5 | 2025-05-04 13:11:43.6837 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+9 | 2025-05-04 13:11:43.6837 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+14 | 2025-05-04 13:11:43.6837 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+14 | 2025-05-04 13:11:43.6837 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\7fd6b20b-e0f7-4ec9-89b0-e2d3203378d3_carousel-2.jpg
+5 | 2025-05-04 13:11:43.6837 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\58bfbba2-7cdb-452e-b07f-291d6029ce5e_E (1).png
+14 | 2025-05-04 13:11:43.6837 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+5 | 2025-05-04 13:11:43.6837 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+9 | 2025-05-04 13:11:43.6916 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+9 | 2025-05-04 13:11:43.6916 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\fa340761-395a-4cfb-94b0-37999c0ecd8c_E (1).png
+9 | 2025-05-04 13:11:43.6916 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+14 | 2025-05-04 13:11:43.6916 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+14 | 2025-05-04 13:11:43.6916 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\1f078670-c064-42fb-9d79-32b7d8a5d7ee_hans-isaacson-yVOm1nuFn9A-unsplash.jpg
+14 | 2025-05-04 13:11:43.6916 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+19 | 2025-05-04 13:12:01.1735 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet started.
+19 | 2025-05-04 13:12:01.1735 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Calling GetAllEmployee from IDataService.
+19 | 2025-05-04 13:12:01.1815 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | Fetching all employees.
+19 | 2025-05-04 13:12:01.1815 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+19 | 2025-05-04 13:12:01.1815 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+19 | 2025-05-04 13:12:01.2392 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | All employees fetched.
+19 | 2025-05-04 13:12:01.2392 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Retrieved 6 employees.
+19 | 2025-05-04 13:12:01.2392 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet completed.
+5 | 2025-05-04 13:12:01.2940 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+19 | 2025-05-04 13:12:01.2940 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+7 | 2025-05-04 13:12:01.2940 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+19 | 2025-05-04 13:12:01.2940 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\2080a5e5-87e4-4932-90eb-965dde704df8_blog-1.jpg
+5 | 2025-05-04 13:12:01.2940 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\7fd6b20b-e0f7-4ec9-89b0-e2d3203378d3_carousel-2.jpg
+7 | 2025-05-04 13:12:01.2940 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\835cc3f5-aeed-4a99-b168-b5b7c3922c7a_E (1).png
+21 | 2025-05-04 13:12:01.2940 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+5 | 2025-05-04 13:12:01.2940 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+14 | 2025-05-04 13:12:01.3056 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+14 | 2025-05-04 13:12:01.3056 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\fa340761-395a-4cfb-94b0-37999c0ecd8c_E (1).png
+21 | 2025-05-04 13:12:01.2940 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\58bfbba2-7cdb-452e-b07f-291d6029ce5e_E (1).png
+19 | 2025-05-04 13:12:01.3056 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+14 | 2025-05-04 13:12:01.3056 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+21 | 2025-05-04 13:12:01.3056 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+7 | 2025-05-04 13:12:01.4571 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+10 | 2025-05-04 13:12:01.5541 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+10 | 2025-05-04 13:12:01.5541 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\OneDrive\Desktop\Documents\Files\1f078670-c064-42fb-9d79-32b7d8a5d7ee_hans-isaacson-yVOm1nuFn9A-unsplash.jpg
+10 | 2025-05-04 13:12:01.5780 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+21 | 2025-05-04 13:12:02.1727 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+5 | 2025-05-04 13:15:17.1972 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+9 | 2025-05-04 13:16:41.8955 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+14 | 2025-05-04 13:17:35.5888 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+10 | 2025-05-04 13:18:37.1715 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+14 | 2025-05-04 13:19:08.2311 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+10 | 2025-05-04 13:19:53.5287 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+14 | 2025-05-04 13:21:32.7786 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+14 | 2025-05-04 13:25:20.8102 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+9 | 2025-05-04 13:26:21.3394 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+7 | 2025-05-04 13:28:22.2163 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+7 | 2025-05-04 13:28:51.7822 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.

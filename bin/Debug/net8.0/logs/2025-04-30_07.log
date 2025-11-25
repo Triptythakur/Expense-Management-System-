@@ -1,0 +1,62 @@
+7 | 2025-04-30 13:12:55.0384 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+7 | 2025-04-30 13:12:55.0384 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+7 | 2025-04-30 13:12:55.1215 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.
+7 | 2025-04-30 13:12:55.6749 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Fetched all employee records.
+7 | 2025-04-30 13:12:55.6749 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Executed list OnGet method successfully. Total records fetched: 6
+7 | 2025-04-30 13:12:55.6761 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: Fetched 6 records from employee expense categories.
+10 | 2025-04-30 13:13:47.5081 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateExpenseCategoryModel.OnGet | Entered OnGet method for UpdateExpenseCategory
+10 | 2025-04-30 13:13:47.5081 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetById | Entered GetById with ID 7
+10 | 2025-04-30 13:13:47.5764 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetById | Employee record fetched.
+10 | 2025-04-30 13:13:47.5764 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateExpenseCategoryModel.OnGet | Exiting OnGet method with populated data
+11 | 2025-04-30 13:13:51.5550 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateExpenseCategoryModel.OnPost | Entered OnPost method for updating expense category
+11 | 2025-04-30 13:13:51.5550 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetById | Entered GetById with ID 7
+11 | 2025-04-30 13:13:51.6290 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetById | Employee record fetched.
+11 | 2025-04-30 13:13:51.6290 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.Update | Entered Update method for ID 7
+11 | 2025-04-30 13:13:51.7221 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.Update | Employee record updated successfully.
+11 | 2025-04-30 13:13:51.7228 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateExpenseCategoryModel.OnPost | Expense category updated successfully.
+10 | 2025-04-30 13:13:51.7228 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+10 | 2025-04-30 13:13:51.7228 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+10 | 2025-04-30 13:13:51.7228 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.
+10 | 2025-04-30 13:13:51.7228 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Fetched all employee records.
+10 | 2025-04-30 13:13:51.7228 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Executed list OnGet method successfully. Total records fetched: 6
+10 | 2025-04-30 13:13:51.7228 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: Fetched 6 records from employee expense categories.
+10 | 2025-04-30 13:13:56.0009 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateExpenseCategoryModel.OnGetDelete | Entered OnGetDelete method for ID 8
+10 | 2025-04-30 13:13:56.0009 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.Delete | Entered Delete method for ID 8
+10 | 2025-04-30 13:13:56.0734 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.Delete | Employee record deleted successfully.
+10 | 2025-04-30 13:13:56.0734 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateExpenseCategoryModel.OnGetDelete | Expense category deleted successfully.
+10 | 2025-04-30 13:13:56.0900 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+10 | 2025-04-30 13:13:56.0900 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+10 | 2025-04-30 13:13:56.0900 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.
+10 | 2025-04-30 13:13:56.0900 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Fetched all employee records.
+10 | 2025-04-30 13:13:56.0900 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Executed list OnGet method successfully. Total records fetched: 5
+10 | 2025-04-30 13:13:56.0900 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: Fetched 5 records from employee expense categories.
+11 | 2025-04-30 13:16:57.2283 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+11 | 2025-04-30 13:16:57.2283 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+11 | 2025-04-30 13:16:57.2283 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.
+11 | 2025-04-30 13:16:57.3712 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Fetched all employee records.
+11 | 2025-04-30 13:16:57.3712 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Executed list OnGet method successfully. Total records fetched: 5
+11 | 2025-04-30 13:16:57.3712 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: Fetched 5 records from employee expense categories.
+5 | 2025-04-30 13:23:19.6083 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+5 | 2025-04-30 13:23:19.6181 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+5 | 2025-04-30 13:23:19.6303 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.
+5 | 2025-04-30 13:23:20.0709 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Fetched all employee records.
+5 | 2025-04-30 13:23:20.0709 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Executed list OnGet method successfully. Total records fetched: 5
+5 | 2025-04-30 13:23:20.0709 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: Fetched 5 records from employee expense categories.
+5 | 2025-04-30 13:23:22.7093 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+5 | 2025-04-30 13:23:22.7093 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+5 | 2025-04-30 13:23:22.7093 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.
+5 | 2025-04-30 13:23:22.7955 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Fetched all employee records.
+5 | 2025-04-30 13:23:22.7955 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Executed list OnGet method successfully. Total records fetched: 5
+5 | 2025-04-30 13:23:22.7955 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: Fetched 5 records from employee expense categories.
+5 | 2025-04-30 13:23:25.1444 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+5 | 2025-04-30 13:23:25.1444 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+5 | 2025-04-30 13:23:25.1444 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.
+5 | 2025-04-30 13:23:25.2163 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Fetched all employee records.
+5 | 2025-04-30 13:23:25.2163 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Executed list OnGet method successfully. Total records fetched: 5
+5 | 2025-04-30 13:23:25.2163 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: Fetched 5 records from employee expense categories.
+7 | 2025-04-30 13:24:29.1361 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+7 | 2025-04-30 13:24:29.1460 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+7 | 2025-04-30 13:24:29.1460 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.
+7 | 2025-04-30 13:24:29.5475 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Fetched all employee records.
+7 | 2025-04-30 13:24:29.5475 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Executed list OnGet method successfully. Total records fetched: 5
+7 | 2025-04-30 13:24:29.5475 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: Fetched 5 records from employee expense categories.

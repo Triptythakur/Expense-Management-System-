@@ -1,0 +1,126 @@
+﻿@page
+@model Expense_Management.Pages.Employee.ExpenseCategoryListModel
+@{
+}
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.5.2/css/bootstrap.css" />
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.2.2/css/dataTables.bootstrap4.css" />
+</head>
+
+ 
+<nav class="navbar bg-dark my-3">
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+        <span class="navbar-text text-light">
+            Expense Category List
+        </span>
+        <input type="text" id="customSearch" placeholder="Search..." class="form-control w-25">
+    </div>
+</nav>
+
+<div class="table-responsive" style="overflow-x: auto; max-width: 100%; ">
+    @Html.Partial("_Message")
+<table class="table table-dark table-striped" id="studentTable">
+    <thead>
+        <tr>
+           
+            <th scope="col">Title</th>
+            <th scope="col">Description</th>
+            <th scope="col">Bill</th>
+            <th scope="col">Action</th>
+            <th scope="col">Delete</th>
+            
+
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.EmployeetList)
+        {
+            <tr>
+               
+                <td>@item.Title</td>
+                <td>@item.Description</td>
+                @if (!string.IsNullOrEmpty(item.Bill))
+                {
+                    <td>
+                        <img src="/Employee/Image?fileName=@item.Bill" width="50" height="50" />
+                    </td>
+                }
+                else
+                {
+                    <td> <h6>No Image</h6></td>
+                }
+
+               <td><a href="/Employee/UpdateExpenseCategory?ExpenseCategoryId=@item.ExpenseCategoryId">Update</a></td>
+                <td><a href="#." onclick="DelitionConfirmation(@item.ExpenseCategoryId)">Delete</a></td>
+
+                
+  </tr>
+        } 
+    </tbody>
+</table>
+<div class="modal fade" id="exampleModalCenter" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLongTitle">Delete!</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                Are you sure you want to delete
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal" onclick="NoDelition()">No</button>
+                <button type="button" class="btn btn-primary" onclick="DeleteEmployee()">Yes</button>
+            </div>
+        </div>
+    </div>
+</div>
+@section scripts{
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="https://cdn.datatables.net/2.2.2/js/dataTables.js"></script>
+    <script src="https://cdn.datatables.net/2.2.2/js/dataTables.bootstrap4.js"></script>
+
+
+    <script src="~/js/jquery.blockUI.js"></script>
+
+    <script type = "text/javascript" >
+         var EmployeeId = 0;
+        function DelitionConfirmation(id){
+            EmployeeId = id;
+            $("#exampleModalCenter").modal("show")
+           
+        }
+        function DeleteEmployee(){
+            $("#exampleModalCenter").modal("hide")
+             $.blockUI();
+
+
+             document.location.href = "/Employee/UpdateExpenseCategory?handler=Delete&ExpenseCategoryId=" + EmployeeId;
+           
+
+        }
+        function NoDelition(){
+          
+            $("#exampleModalCenter").modal("hide")
+              $.blockUI();
+
+        }
+       
+
+         $(document).ready(function () {
+            var table = $('#studentTable').DataTable({
+                dom: 'lrtip' // removes the default search box
+            });
+
+            $('#customSearch').on('keyup', function () {
+                table.search(this.value).draw();
+            });
+        });
+    </script>
+}

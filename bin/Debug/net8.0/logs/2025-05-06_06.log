@@ -1,0 +1,258 @@
+10 | 2025-05-06 11:30:08.2542 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeDepartmentModel.OnGet | EmployeeDepartmentModel.OnGet called.
+10 | 2025-05-06 11:30:21.1782 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeDepartmentModel.OnPost | EmployeeDepartmentModel.OnPost started.
+10 | 2025-05-06 11:30:21.1782 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeDepartmentModel.OnPost | Department object created with name: IT
+10 | 2025-05-06 11:30:21.1782 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeDepartmentModel.OnPost | Calling AddDepartment from IDataService.
+10 | 2025-05-06 11:30:21.1782 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.AddDepartment | Adding new department.
+10 | 2025-05-06 11:30:21.1782 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+10 | 2025-05-06 11:30:21.1782 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+10 | 2025-05-06 11:30:21.2239 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.AddDepartment | Department added.
+10 | 2025-05-06 11:30:21.2239 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeDepartmentModel.OnPost | Department added successfully. Redirecting to DepartmentList.
+11 | 2025-05-06 11:30:21.2239 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DepartmentListModel.LogMessage | Calling list OnGet method
+11 | 2025-05-06 11:30:21.2239 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDepartment | Fetching all departments.
+11 | 2025-05-06 11:30:21.2239 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+11 | 2025-05-06 11:30:21.2239 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+11 | 2025-05-06 11:30:21.2239 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDepartment | Departments fetched.
+11 | 2025-05-06 11:30:21.2378 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DepartmentListModel.LogMessage | Executed list OnGet method
+9 | 2025-05-06 11:39:29.6377 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+20 | 2025-05-06 11:42:04.6775 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+14 | 2025-05-06 11:43:02.4956 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+5 | 2025-05-06 11:43:12.0916 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeDepartmentModel.OnGet | EmployeeDepartmentModel.OnGet called.
+5 | 2025-05-06 11:43:13.6466 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DepartmentListModel.LogMessage | Calling list OnGet method
+5 | 2025-05-06 11:43:13.6466 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDepartment | Fetching all departments.
+5 | 2025-05-06 11:43:13.7161 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-06 11:43:13.8231 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-06 11:43:14.1963 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDepartment | Departments fetched.
+5 | 2025-05-06 11:43:14.1963 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DepartmentListModel.LogMessage | Executed list OnGet method
+10 | 2025-05-06 11:43:30.4078 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+5 | 2025-05-06 11:43:31.6819 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet started.
+5 | 2025-05-06 11:43:31.6819 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Calling GetAllEmployee from IDataService.
+5 | 2025-05-06 11:43:31.6819 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | Fetching all employees.
+5 | 2025-05-06 11:43:31.6819 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-06 11:43:31.6917 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-06 11:43:31.7401 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | All employees fetched.
+5 | 2025-05-06 11:43:31.7401 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Retrieved 9 employees.
+5 | 2025-05-06 11:43:31.7401 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet completed.
+9 | 2025-05-06 11:43:31.7881 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+9 | 2025-05-06 11:43:31.7881 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\Downloads\Help\Expense Management\wwwroot\Uploads\ProfilePics\429c7edc-98ad-4e5c-acd4-2e46bb1d7683_blog-1.jpg
+9 | 2025-05-06 11:43:31.7881 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+5 | 2025-05-06 11:43:34.8016 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeDepartmentModel.OnGet | EmployeeDepartmentModel.OnGet called.
+10 | 2025-05-06 11:43:36.2191 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DepartmentListModel.LogMessage | Calling list OnGet method
+10 | 2025-05-06 11:43:36.2191 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDepartment | Fetching all departments.
+10 | 2025-05-06 11:43:36.2225 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+10 | 2025-05-06 11:43:36.2225 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+10 | 2025-05-06 11:43:36.3007 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDepartment | Departments fetched.
+10 | 2025-05-06 11:43:36.3007 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DepartmentListModel.LogMessage | Executed list OnGet method
+5 | 2025-05-06 11:43:42.0962 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeDepartmentModel.OnGet | EmployeeDepartmentModel.OnGet called.
+5 | 2025-05-06 11:43:43.2619 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DepartmentListModel.LogMessage | Calling list OnGet method
+5 | 2025-05-06 11:43:43.2619 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDepartment | Fetching all departments.
+5 | 2025-05-06 11:43:43.2619 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-06 11:43:43.2619 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-06 11:43:43.2919 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDepartment | Departments fetched.
+5 | 2025-05-06 11:43:43.2919 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DepartmentListModel.LogMessage | Executed list OnGet method
+5 | 2025-05-06 11:59:42.0485 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+5 | 2025-05-06 11:59:44.9908 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeDepartmentModel.OnGet | EmployeeDepartmentModel.OnGet called.
+5 | 2025-05-06 11:59:46.9792 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+5 | 2025-05-06 11:59:46.9792 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+5 | 2025-05-06 11:59:46.9940 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.
+5 | 2025-05-06 11:59:47.0520 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-06 11:59:47.1520 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-06 11:59:47.4422 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Fetched all employee records.
+5 | 2025-05-06 11:59:47.4422 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Executed list OnGet method successfully. Total records fetched: 12
+5 | 2025-05-06 11:59:47.4422 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: Fetched 12 records from employee expense categories.
+9 | 2025-05-06 12:00:55.3158 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+7 | 2025-05-06 12:01:23.5040 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Start execution of DesignationListModel.OnGet method.
+7 | 2025-05-06 12:01:23.5040 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Calling GetAllDesignation from IDataService.
+7 | 2025-05-06 12:01:23.5204 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Fetching all designations.
+7 | 2025-05-06 12:01:23.5776 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+7 | 2025-05-06 12:01:23.6630 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+7 | 2025-05-06 12:01:23.9869 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Designations fetched.
+7 | 2025-05-06 12:01:23.9869 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Retrieved 1 designations.
+7 | 2025-05-06 12:01:23.9884 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Completed execution of DesignationListModel.OnGet method.
+17 | 2025-05-06 12:01:52.7835 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.AddDesignation | Adding new designation.
+17 | 2025-05-06 12:01:52.7852 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+17 | 2025-05-06 12:01:52.7852 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+17 | 2025-05-06 12:01:52.8771 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.AddDesignation | Designation added.
+19 | 2025-05-06 12:01:52.8853 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Start execution of DesignationListModel.OnGet method.
+19 | 2025-05-06 12:01:52.8853 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Calling GetAllDesignation from IDataService.
+19 | 2025-05-06 12:01:52.8853 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Fetching all designations.
+19 | 2025-05-06 12:01:52.8853 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+19 | 2025-05-06 12:01:52.8853 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+19 | 2025-05-06 12:01:52.8978 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Designations fetched.
+19 | 2025-05-06 12:01:52.8978 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Retrieved 2 designations.
+19 | 2025-05-06 12:01:52.8978 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Completed execution of DesignationListModel.OnGet method.
+17 | 2025-05-06 12:01:56.9841 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateDesignationModel.OnGet | UpdateDesignationModel.OnGet started.
+17 | 2025-05-06 12:01:56.9841 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetByDesignationId | Fetching designation by ID: 8
+17 | 2025-05-06 12:01:56.9841 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+17 | 2025-05-06 12:01:56.9841 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+17 | 2025-05-06 12:01:57.0373 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetByDesignationId | Designation fetched.
+17 | 2025-05-06 12:01:57.0373 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateDesignationModel.OnGet | Fetched designation details for ID: 8
+17 | 2025-05-06 12:01:57.0373 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateDesignationModel.OnGet | UpdateDesignationModel.OnGet completed.
+21 | 2025-05-06 12:02:01.4010 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateDesignationModel.OnPost | UpdateDesignationModel.OnPost started.
+21 | 2025-05-06 12:02:01.4010 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetByDesignationId | Fetching designation by ID: 8
+21 | 2025-05-06 12:02:01.4010 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+21 | 2025-05-06 12:02:01.4010 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+21 | 2025-05-06 12:02:01.4500 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetByDesignationId | Designation fetched.
+21 | 2025-05-06 12:02:01.4500 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.UpdateDesignation | Updating designation with ID: CoreLayer.BussinessObject.Designation
+21 | 2025-05-06 12:02:01.4500 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+21 | 2025-05-06 12:02:01.4500 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+21 | 2025-05-06 12:02:01.5023 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.UpdateDesignation | Designation updated.
+21 | 2025-05-06 12:02:01.5023 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateDesignationModel.OnPost | Updated designation with ID: 8
+17 | 2025-05-06 12:02:01.5187 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Start execution of DesignationListModel.OnGet method.
+17 | 2025-05-06 12:02:01.5187 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Calling GetAllDesignation from IDataService.
+17 | 2025-05-06 12:02:01.5196 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Fetching all designations.
+17 | 2025-05-06 12:02:01.5196 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+17 | 2025-05-06 12:02:01.5196 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+17 | 2025-05-06 12:02:01.7284 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Designations fetched.
+17 | 2025-05-06 12:02:01.7284 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Retrieved 2 designations.
+17 | 2025-05-06 12:02:01.7284 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Completed execution of DesignationListModel.OnGet method.
+9 | 2025-05-06 12:04:34.8688 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+5 | 2025-05-06 12:04:40.3578 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Start execution of DesignationListModel.OnGet method.
+5 | 2025-05-06 12:04:40.3578 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Calling GetAllDesignation from IDataService.
+5 | 2025-05-06 12:04:40.3730 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Fetching all designations.
+5 | 2025-05-06 12:04:40.4219 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-06 12:04:40.4989 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-06 12:04:40.7360 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Designations fetched.
+5 | 2025-05-06 12:04:40.7360 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Retrieved 2 designations.
+5 | 2025-05-06 12:04:40.7360 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Completed execution of DesignationListModel.OnGet method.
+5 | 2025-05-06 12:04:49.5873 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateDesignationModel.OnGet | UpdateDesignationModel.OnGet started.
+5 | 2025-05-06 12:04:49.5873 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetByDesignationId | Fetching designation by ID: 8
+5 | 2025-05-06 12:04:49.5873 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-06 12:04:49.5873 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-06 12:04:49.6455 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetByDesignationId | Designation fetched.
+5 | 2025-05-06 12:04:49.6455 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateDesignationModel.OnGet | Fetched designation details for ID: 8
+5 | 2025-05-06 12:04:49.6455 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateDesignationModel.OnGet | UpdateDesignationModel.OnGet completed.
+5 | 2025-05-06 12:05:02.0290 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateDesignationModel.OnPost | UpdateDesignationModel.OnPost started.
+5 | 2025-05-06 12:05:02.0290 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetByDesignationId | Fetching designation by ID: 8
+5 | 2025-05-06 12:05:02.0290 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-06 12:05:02.0290 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-06 12:05:02.0885 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetByDesignationId | Designation fetched.
+5 | 2025-05-06 12:05:02.0885 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.UpdateDesignation | Updating designation with ID: CoreLayer.BussinessObject.Designation
+5 | 2025-05-06 12:05:02.0885 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-06 12:05:02.0885 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-06 12:05:02.1501 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.UpdateDesignation | Designation updated.
+5 | 2025-05-06 12:05:02.1501 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateDesignationModel.OnPost | Updated designation with ID: 8
+7 | 2025-05-06 12:05:02.1501 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Start execution of DesignationListModel.OnGet method.
+7 | 2025-05-06 12:05:02.1501 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Calling GetAllDesignation from IDataService.
+7 | 2025-05-06 12:05:02.1660 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Fetching all designations.
+7 | 2025-05-06 12:05:02.1660 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+7 | 2025-05-06 12:05:02.1660 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+7 | 2025-05-06 12:05:02.1660 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Designations fetched.
+7 | 2025-05-06 12:05:02.1660 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Retrieved 2 designations.
+7 | 2025-05-06 12:05:02.1660 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Completed execution of DesignationListModel.OnGet method.
+10 | 2025-05-06 12:06:04.6278 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+5 | 2025-05-06 12:06:15.0590 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Start execution of DesignationListModel.OnGet method.
+5 | 2025-05-06 12:06:15.0590 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Calling GetAllDesignation from IDataService.
+5 | 2025-05-06 12:06:15.0725 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Fetching all designations.
+5 | 2025-05-06 12:06:15.1170 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-06 12:06:15.2089 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-06 12:06:15.4840 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Designations fetched.
+5 | 2025-05-06 12:06:15.4840 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Retrieved 2 designations.
+5 | 2025-05-06 12:06:15.4840 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Completed execution of DesignationListModel.OnGet method.
+14 | 2025-05-06 12:13:01.1618 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+5 | 2025-05-06 12:13:05.7546 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Start execution of DesignationListModel.OnGet method.
+5 | 2025-05-06 12:13:05.7546 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Calling GetAllDesignation from IDataService.
+5 | 2025-05-06 12:13:05.7875 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Fetching all designations.
+5 | 2025-05-06 12:13:05.9073 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-06 12:13:05.9922 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-06 12:13:06.2989 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Designations fetched.
+5 | 2025-05-06 12:13:06.2989 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Retrieved 2 designations.
+5 | 2025-05-06 12:13:06.2989 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Completed execution of DesignationListModel.OnGet method.
+10 | 2025-05-06 12:13:18.8761 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateDesignationModel.OnGetDelete | UpdateDesignationModel.OnGetDelete started for ID: 8
+10 | 2025-05-06 12:13:19.1925 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.DeleteDesignation | Deleting designation with ID: 8
+10 | 2025-05-06 12:13:19.1925 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+10 | 2025-05-06 12:13:19.1925 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+10 | 2025-05-06 12:13:19.2496 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.DeleteDesignation | Designation deleted.
+10 | 2025-05-06 12:13:19.4110 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateDesignationModel.OnGetDelete | Deleted designation with ID: 8
+7 | 2025-05-06 12:13:20.0180 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DepartmentListModel.LogMessage | Calling list OnGet method
+7 | 2025-05-06 12:13:20.0180 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDepartment | Fetching all departments.
+7 | 2025-05-06 12:13:20.0194 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+7 | 2025-05-06 12:13:20.0194 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+7 | 2025-05-06 12:13:20.0194 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDepartment | Departments fetched.
+7 | 2025-05-06 12:13:20.0194 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DepartmentListModel.LogMessage | Executed list OnGet method
+7 | 2025-05-06 12:13:26.7293 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Start execution of DesignationListModel.OnGet method.
+7 | 2025-05-06 12:13:26.7293 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Calling GetAllDesignation from IDataService.
+7 | 2025-05-06 12:13:26.7293 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Fetching all designations.
+7 | 2025-05-06 12:13:26.7293 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+7 | 2025-05-06 12:13:26.7431 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+7 | 2025-05-06 12:13:26.8030 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Designations fetched.
+7 | 2025-05-06 12:13:26.8030 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Retrieved 1 designations.
+7 | 2025-05-06 12:13:26.8030 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Completed execution of DesignationListModel.OnGet method.
+10 | 2025-05-06 12:14:20.4972 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+9 | 2025-05-06 12:14:25.9411 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Start execution of DesignationListModel.OnGet method.
+9 | 2025-05-06 12:14:25.9411 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Calling GetAllDesignation from IDataService.
+9 | 2025-05-06 12:14:25.9411 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Fetching all designations.
+9 | 2025-05-06 12:14:25.9932 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+9 | 2025-05-06 12:14:26.0831 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+9 | 2025-05-06 12:14:26.3654 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllDesignation | Designations fetched.
+9 | 2025-05-06 12:14:26.3654 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Retrieved 1 designations.
+9 | 2025-05-06 12:14:26.3654 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.DesignationListModel.OnGet | Completed execution of DesignationListModel.OnGet method.
+5 | 2025-05-06 12:14:33.4887 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeDepartmentModel.OnGet | EmployeeDepartmentModel.OnGet called.
+5 | 2025-05-06 12:14:37.2805 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet started.
+5 | 2025-05-06 12:14:37.2805 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Calling GetAllEmployee from IDataService.
+5 | 2025-05-06 12:14:37.2805 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | Fetching all employees.
+5 | 2025-05-06 12:14:37.2805 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-06 12:14:37.2805 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-06 12:14:37.3259 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | All employees fetched.
+5 | 2025-05-06 12:14:37.3259 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Retrieved 9 employees.
+5 | 2025-05-06 12:14:37.3259 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet completed.
+7 | 2025-05-06 12:14:37.3722 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+7 | 2025-05-06 12:14:37.3722 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\Downloads\Help\Expense Management\wwwroot\Uploads\ProfilePics\429c7edc-98ad-4e5c-acd4-2e46bb1d7683_blog-1.jpg
+7 | 2025-05-06 12:14:37.3722 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+5 | 2025-05-06 12:14:38.3366 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet started.
+5 | 2025-05-06 12:14:38.3366 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Calling GetAllEmployee from IDataService.
+5 | 2025-05-06 12:14:38.3366 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | Fetching all employees.
+5 | 2025-05-06 12:14:38.3366 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-06 12:14:38.3366 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-06 12:14:38.3984 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAllEmployee | All employees fetched.
+5 | 2025-05-06 12:14:38.3984 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | Retrieved 9 employees.
+5 | 2025-05-06 12:14:38.3984 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.EmployeeListModel.OnGet | EmployeeListModel.OnGet completed.
+7 | 2025-05-06 12:14:38.4231 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | ImageModel.OnGet started.
+7 | 2025-05-06 12:14:38.4231 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Attempting to read image file: C:\Users\Jyoti\Downloads\Help\Expense Management\wwwroot\Uploads\ProfilePics\429c7edc-98ad-4e5c-acd4-2e46bb1d7683_blog-1.jpg
+7 | 2025-05-06 12:14:38.4253 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ImageModel.OnGet | Image file read successfully. Returning file content.
+15 | 2025-05-06 12:14:47.9008 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseProjectModel.OnGet | GET: AddExpenseProject page loaded.
+14 | 2025-05-06 12:20:34.5115 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+5 | 2025-05-06 12:20:40.8745 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+5 | 2025-05-06 12:20:40.8745 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+5 | 2025-05-06 12:20:40.8930 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.
+5 | 2025-05-06 12:20:40.9326 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-06 12:20:41.0408 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-06 12:20:41.2959 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Fetched all employee records.
+5 | 2025-05-06 12:20:41.2959 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Executed list OnGet method successfully. Total records fetched: 12
+5 | 2025-05-06 12:20:41.2959 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: Fetched 12 records from employee expense categories.
+9 | 2025-05-06 12:23:01.9982 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+7 | 2025-05-06 12:23:09.4493 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+7 | 2025-05-06 12:23:09.4493 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+7 | 2025-05-06 12:23:09.4642 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.
+7 | 2025-05-06 12:23:09.4978 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+7 | 2025-05-06 12:23:09.5896 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+7 | 2025-05-06 12:23:09.8226 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Fetched all employee records.
+7 | 2025-05-06 12:23:09.8226 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Executed list OnGet method successfully. Total records fetched: 12
+7 | 2025-05-06 12:23:09.8226 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: Fetched 12 records from employee expense categories.
+5 | 2025-05-06 12:23:12.7679 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+5 | 2025-05-06 12:23:12.7699 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+5 | 2025-05-06 12:23:12.7699 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.
+5 | 2025-05-06 12:23:12.7699 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+5 | 2025-05-06 12:23:12.7699 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+5 | 2025-05-06 12:23:12.8351 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Fetched all employee records.
+5 | 2025-05-06 12:23:12.8351 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Executed list OnGet method successfully. Total records fetched: 12
+5 | 2025-05-06 12:23:12.8351 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: Fetched 12 records from employee expense categories.
+9 | 2025-05-06 12:23:44.0931 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnPost | OnPost called - Saving new expense category.
+9 | 2025-05-06 12:23:44.1037 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.Add | Entered Add method in EmployeeManager.
+9 | 2025-05-06 12:23:44.1037 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+9 | 2025-05-06 12:23:44.1037 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+9 | 2025-05-06 12:23:44.1850 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.Add | Employee record added successfully.
+9 | 2025-05-06 12:23:44.1850 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnPost | Audit: Expense category added - Title: Department Head, FileName: 3de921b0-65e2-4839-852d-12f10db5360c_blog-2.jpg
+9 | 2025-05-06 12:23:53.9106 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+9 | 2025-05-06 12:23:53.9106 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+9 | 2025-05-06 12:23:53.9106 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.
+9 | 2025-05-06 12:23:53.9106 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+9 | 2025-05-06 12:23:53.9106 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+9 | 2025-05-06 12:23:53.9106 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Fetched all employee records.
+9 | 2025-05-06 12:23:53.9255 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Executed list OnGet method successfully. Total records fetched: 13
+9 | 2025-05-06 12:23:53.9255 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: Fetched 13 records from employee expense categories.
+24 | 2025-05-06 12:24:27.0217 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateExpenseCategoryModel.OnGet | Entered OnGet method for UpdateExpenseCategory
+24 | 2025-05-06 12:24:27.0217 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetById | Entered GetById with ID 17
+24 | 2025-05-06 12:24:27.0217 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+24 | 2025-05-06 12:24:27.0217 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.
+24 | 2025-05-06 12:24:27.0554 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetById | Employee record fetched.
+24 | 2025-05-06 12:24:27.0554 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.UpdateExpenseCategoryModel.OnGet | Exiting OnGet method with populated data

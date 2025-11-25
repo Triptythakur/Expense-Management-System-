@@ -1,0 +1,17 @@
+14 | 2025-04-30 00:41:40.5545 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | OnGet called - Fetching IsBillMandatoryList
+14 | 2025-04-30 00:41:40.5545 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | Audit: User accessed AddExpenseCategory page.
+5 | 2025-04-30 00:41:43.8714 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | OnGet called - Fetching IsBillMandatoryList
+5 | 2025-04-30 00:41:43.8714 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | Audit: User accessed AddExpenseCategory page.
+7 | 2025-04-30 00:42:04.4423 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | OnGet called - Fetching IsBillMandatoryList
+7 | 2025-04-30 00:42:04.4423 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | Audit: User accessed AddExpenseCategory page.
+5 | 2025-04-30 00:42:44.6484 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | OnGet called - Fetching IsBillMandatoryList
+5 | 2025-04-30 00:42:44.6484 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | Audit: User accessed AddExpenseCategory page.
+5 | 2025-04-30 00:42:47.6555 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | OnGet called - Fetching IsBillMandatoryList
+5 | 2025-04-30 00:42:47.6555 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | Audit: User accessed AddExpenseCategory page.
+11 | 2025-04-30 00:42:49.9067 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | OnGet called - Fetching IsBillMandatoryList
+11 | 2025-04-30 00:42:49.9067 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | Audit: User accessed AddExpenseCategory page.
+19 | 2025-04-30 00:43:44.1631 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | OnGet called - Fetching IsBillMandatoryList
+19 | 2025-04-30 00:43:44.1631 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | Audit: User accessed AddExpenseCategory page.
+14 | 2025-04-30 00:44:13.0932 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | calling list onget method
+15 | 2025-04-30 00:44:56.4968 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | calling list onget method
+15 | 2025-04-30 00:44:57.0634 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Exicute list onget method

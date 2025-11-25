@@ -1,0 +1,8 @@
+9 | 2025-04-29 22:59:48.4963 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | OnGet called - Fetching IsBillMandatoryList
+9 | 2025-04-29 22:59:48.5101 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | Audit: User accessed AddExpenseCategory page.
+5 | 2025-04-29 23:00:05.0138 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnPost | OnPost called - Saving new expense category.
+5 | 2025-04-29 23:00:05.9866 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnPost | Audit: Expense category added - Title: dwy, FileName: 3fa89f88-aad5-4f29-a354-a2672b34a0e6_E (1).png
+7 | 2025-04-29 23:14:55.7155 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | OnGet called - Fetching IsBillMandatoryList
+7 | 2025-04-29 23:14:55.7342 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnGet | Audit: User accessed AddExpenseCategory page.
+7 | 2025-04-29 23:15:14.2745 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnPost | OnPost called - Saving new expense category.
+7 | 2025-04-29 23:15:16.1646 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddExpenseCategoryModel.OnPost | Audit: Expense category added - Title: fgnfkhjkghgfh, FileName: 0353d39f-6e60-464a-a64c-46dd0034b11b_E (1).png

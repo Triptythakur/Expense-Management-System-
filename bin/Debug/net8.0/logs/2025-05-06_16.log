@@ -1,0 +1,8 @@
+5 | 2025-05-06 22:03:39.3894 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnGet | GET: AddEmployee page loaded.
+17 | 2025-05-06 22:04:13.1560 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnPost | Attempting to upload profile picture...
+17 | 2025-05-06 22:04:20.0283 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnPost | Profile picture uploaded: c0fe49e0-ee22-4da4-932c-b480dfc49219_E.png
+17 | 2025-05-06 22:04:23.2472 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.AddEmployeeModel.OnPost | Calling AddEmployee from EmployeeManager service.
+17 | 2025-05-06 22:04:23.7864 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.AddEmployee | Entered AddEmployee method.
+17 | 2025-05-06 22:04:23.7864 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetByEmployeeEmail | Fetching employee by email: g999j@gmail.com
+17 | 2025-05-06 22:04:24.2001 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Attempting to create database connection...
+17 | 2025-05-06 22:04:24.4414 | DEBUG | DataLayer.ConnectionFactory | DataLayer.ConnectionFactory.CreateDataBase | Database connection created successfully.

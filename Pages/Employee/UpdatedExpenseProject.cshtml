@@ -1,0 +1,62 @@
+﻿@page
+@model Expense_Management.Pages.Employee.UpdatedExpenseProjectModel
+@{
+}
+@Html.Partial("_Message")
+<div class="container">
+    <link href="https://unpkg.com/gijgo@1.9.14/css/gijgo.min.css" rel="stylesheet" type="text/css" enctype="multipart/form-data" />
+    <h1 class="mb-3 text-warning">Add Expense Project</h1>
+    <form method="post" class="row g-3 " enctype="multipart/form-data">
+        <div class="col-md-12">
+
+
+            <label for="box" class="form-label text-warning ">Select</label>
+
+            @Html.DropDownListFor(x => x.Department, new SelectList(Model.DepartmentList), "Select Department", new { @class = "form-control border-warning bg-secondary" })
+            @Html.ValidationMessageFor(x => x.Department)
+        </div>
+        <div class="col-md-12">
+            <label for="exampleInputTitle" class="form-label text-warning">Title</label>
+
+            @Html.TextBoxFor(x => x.Title, new { placeholder = "Title", @class = "form-control border-warning bg-secondary" })
+            @Html.ValidationMessageFor(x => x.Title)
+
+        </div>
+        <div class="col-md-12">
+
+
+
+
+            <label for="exampleInputDescription" class="form-label text-warning">Description</label>
+
+            @Html.TextBoxFor(x => x.Description, new { placeholder = "Description", @class = "form-control border-warning bg-secondary" })
+            @Html.ValidationMessageFor(x => x.Description)
+
+        </div>
+        <div class="col-12">
+            <button type="submit" class="btn btn-dark text-secondary" onclick="SubmitForm()">Add</button>
+        </div>
+
+    </form>
+</div>
+@section Scripts {
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+    <script src="~/js/jquery.blockUI.js"></script>
+    <script type="text/javascript">
+
+
+
+         function SubmitForm() {
+
+             $.blockUI();
+
+           $('form').submit();
+
+        }
+
+
+
+    </script>
+
+}

@@ -1,0 +1,6 @@
+9 | 2025-04-30 17:56:38.6579 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.AddEmployee | calling  Add by CoreLayer.BussinessObject.Employees
+10 | 2025-04-30 18:01:12.1816 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.AddEmployee | calling  Add by CoreLayer.BussinessObject.Employees
+3 | 2025-04-30 18:02:17.7939 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.AddEmployee | calling  Add by CoreLayer.BussinessObject.Employees
+7 | 2025-04-30 18:12:43.7155 | DEBUG | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | Calling list OnGet method to retrieve all employee expense categories.
+7 | 2025-04-30 18:12:43.7283 | INFO | Expense_Management.Pages.BaseModel | Expense_Management.Pages.Employee.ExpenseCategoryListModel.OnGet | AUDIT: User fetched the list of expense categories.
+7 | 2025-04-30 18:12:43.7444 | DEBUG | ProjectServiceLayer.Service.EmployeeManger | ProjectServiceLayer.Service.EmployeeManger.GetAll | Entered GetAll method in EmployeeManager.

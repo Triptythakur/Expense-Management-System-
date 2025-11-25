@@ -1,0 +1,53 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+input[type="file"]::file-selector-button {
+    background-color: #f1b963;
+    /* Bootstrap bg-secondary */
+    color: black; /* Text color */
+    /* Bootstrap border-warning */
+    padding: 5px 12px;
+    border-radius: 0.25rem;
+}
+
+    /* Optional: Add hover effect */
+    input[type="file"]::file-selector-button:hover {
+        background-color: #5a6268;
+    }
+/* Hide scrollbar for Chrome, Safari and Opera */
+.table-responsive::-webkit-scrollbar {
+    display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.table-responsive {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+}
+.overflow-auto::-webkit-scrollbar {
+    display: none; /* Chrome, Safari */
+}
+
+.overflow-auto {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+}

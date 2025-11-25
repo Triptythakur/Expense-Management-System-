@@ -1,0 +1,1214 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3E3DE89-85ED-4042-8790-54DF684C8FD6}|..\\CoreLayer\\CoreLayer.csproj|c:\\users\\jyoti\\downloads\\help\\corelayer\\bussinessobject\\expensereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3E3DE89-85ED-4042-8790-54DF684C8FD6}|..\\CoreLayer\\CoreLayer.csproj|c:\\users\\jyoti\\downloads\\help\\corelayer\\bussinessobject\\designation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3E3DE89-85ED-4042-8790-54DF684C8FD6}|..\\CoreLayer\\CoreLayer.csproj|c:\\users\\jyoti\\downloads\\help\\corelayer\\corelayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF23C925-F5DC-42EB-B090-12C5A79F28CE}|..\\DataLayer\\DataLayer.csproj|c:\\users\\jyoti\\downloads\\help\\datalayer\\connectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF23C925-F5DC-42EB-B090-12C5A79F28CE}|..\\DataLayer\\DataLayer.csproj|c:\\users\\jyoti\\downloads\\help\\datalayer\\employeedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF23C925-F5DC-42EB-B090-12C5A79F28CE}|..\\DataLayer\\DataLayer.csproj|c:\\users\\jyoti\\downloads\\help\\datalayer\\datalayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6D7F5E-B883-49F7-AE7D-449BDDB4DAE2}|..\\ProjectServiceLayer\\ProjectServiceLayer.csproj|c:\\users\\jyoti\\downloads\\help\\projectservicelayer\\service\\employeemanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\shared\\_message.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\shared\\_message.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\adddesignation.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\adddesignation.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\adddesignation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\adddesignation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\addemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\addemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\addemployee.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\addemployee.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\addexpensecategory.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\addexpensecategory.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\updatedexpenseproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\updatedexpenseproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\updatedexpenseproject.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\updatedexpenseproject.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3E3DE89-85ED-4042-8790-54DF684C8FD6}|..\\CoreLayer\\CoreLayer.csproj|c:\\users\\jyoti\\downloads\\help\\corelayer\\bussinessobject\\expenseproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\designationlist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\designationlist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\updatedesignation.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\updatedesignation.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\updatedepartment.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\updatedepartment.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\expensecategorylist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\expensecategorylist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\employeelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\employeelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\updateexpensecategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\updateexpensecategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\expensereportlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\expensereportlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\updateexpensecategory.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\updateexpensecategory.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\updateemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\updateemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\departmentlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\departmentlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\image.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\image.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\expensecategorylist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\expensecategorylist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\updateemployee.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\updateemployee.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\updatedepartment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\updatedepartment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\addexpenseproject.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\addexpenseproject.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\commanfunction\\constant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:commanfunction\\constant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\updateexpensereport.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\updateexpensereport.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\commanfunction\\appcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:commanfunction\\appcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\commanfunction\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:commanfunction\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\expensereportlist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\expensereportlist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\expenseprojectlist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\expenseprojectlist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\employeelist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\employeelist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\employeedepartment.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\employeedepartment.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\departmentlist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\departmentlist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\addexpensereport.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\addexpensereport.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\addexpenseproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\addexpenseproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\addexpensecategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\addexpensecategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\updateexpensereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\updateexpensereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\designationlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\designationlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\expenseprojectlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\expenseprojectlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\updatedesignation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\updatedesignation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\employeedepartment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\employeedepartment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\addexpensereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\addexpensereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3E3DE89-85ED-4042-8790-54DF684C8FD6}|..\\CoreLayer\\CoreLayer.csproj|c:\\users\\jyoti\\downloads\\help\\corelayer\\bussinessobject\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6D7F5E-B883-49F7-AE7D-449BDDB4DAE2}|..\\ProjectServiceLayer\\ProjectServiceLayer.csproj|c:\\users\\jyoti\\downloads\\help\\projectservicelayer\\constant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\commanfunction\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:commanfunction\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3E3DE89-85ED-4042-8790-54DF684C8FD6}|..\\CoreLayer\\CoreLayer.csproj|c:\\users\\jyoti\\downloads\\help\\corelayer\\bussinessobject\\employeeinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3E3DE89-85ED-4042-8790-54DF684C8FD6}|..\\CoreLayer\\CoreLayer.csproj|c:\\users\\jyoti\\downloads\\help\\corelayer\\bussinessobject\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6D7F5E-B883-49F7-AE7D-449BDDB4DAE2}|..\\ProjectServiceLayer\\ProjectServiceLayer.csproj|c:\\users\\jyoti\\downloads\\help\\projectservicelayer\\projectservicelayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\expense management.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:expense management.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3E3DE89-85ED-4042-8790-54DF684C8FD6}|..\\CoreLayer\\CoreLayer.csproj|c:\\users\\jyoti\\downloads\\help\\corelayer\\bussinessobject\\bussinessobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3E3DE89-85ED-4042-8790-54DF684C8FD6}|..\\CoreLayer\\CoreLayer.csproj|c:\\users\\jyoti\\downloads\\help\\corelayer\\service\\idataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\basemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\basemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3E3DE89-85ED-4042-8790-54DF684C8FD6}|..\\CoreLayer\\CoreLayer.csproj|c:\\users\\jyoti\\downloads\\help\\corelayer\\operationalresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\employee\\image.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\employee\\image.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|c:\\users\\jyoti\\downloads\\help\\expense management\\expense management.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{81D2DBEB-54E5-4B7D-B7A4-633B1063C639}|Expense Management.csproj|solutionrelative:expense management.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 12,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 388,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-29T13:56:30.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CoreLayer.csproj",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\CoreLayer.csproj",
+              "RelativeDocumentMoniker": "..\\CoreLayer\\CoreLayer.csproj",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\CoreLayer.csproj",
+              "RelativeToolTip": "..\\CoreLayer\\CoreLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-29T11:36:10.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Designation.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\BussinessObject\\Designation.cs",
+              "RelativeDocumentMoniker": "..\\CoreLayer\\BussinessObject\\Designation.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\BussinessObject\\Designation.cs",
+              "RelativeToolTip": "..\\CoreLayer\\BussinessObject\\Designation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T05:58:05.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExpenseReport.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\BussinessObject\\ExpenseReport.cs",
+              "RelativeDocumentMoniker": "..\\CoreLayer\\BussinessObject\\ExpenseReport.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\BussinessObject\\ExpenseReport.cs",
+              "RelativeToolTip": "..\\CoreLayer\\BussinessObject\\ExpenseReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T08:05:02.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\DataLayer\\ConnectionFactory.cs",
+              "RelativeDocumentMoniker": "..\\DataLayer\\ConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\DataLayer\\ConnectionFactory.cs",
+              "RelativeToolTip": "..\\DataLayer\\ConnectionFactory.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T13:54:20.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeDb.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\DataLayer\\EmployeeDb.cs",
+              "RelativeDocumentMoniker": "..\\DataLayer\\EmployeeDb.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\DataLayer\\EmployeeDb.cs",
+              "RelativeToolTip": "..\\DataLayer\\EmployeeDb.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T07:03:53.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataLayer.csproj",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\DataLayer\\DataLayer.csproj",
+              "RelativeDocumentMoniker": "..\\DataLayer\\DataLayer.csproj",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\DataLayer\\DataLayer.csproj",
+              "RelativeToolTip": "..\\DataLayer\\DataLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-29T12:31:31.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeManger.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\ProjectServiceLayer\\Service\\EmployeeManger.cs",
+              "RelativeDocumentMoniker": "..\\ProjectServiceLayer\\Service\\EmployeeManger.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\ProjectServiceLayer\\Service\\EmployeeManger.cs",
+              "RelativeToolTip": "..\\ProjectServiceLayer\\Service\\EmployeeManger.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T06:54:37.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Message.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Shared\\_Message.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Message.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Shared\\_Message.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Message.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-30T11:50:29.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddDesignation.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddDesignation.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\AddDesignation.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddDesignation.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\AddDesignation.cshtml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwEQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T05:55:03.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddDesignation.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddDesignation.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\AddDesignation.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddDesignation.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\AddDesignation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-01T10:59:18.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAALQAAAAAAAAAAAAAAKUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-29T10:42:18.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddEmployee.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddEmployee.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\AddEmployee.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddEmployee.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\AddEmployee.cshtml.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAwwJoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T11:04:22.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-04-29T10:42:22.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddEmployee.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddEmployee.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\AddEmployee.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddEmployee.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\AddEmployee.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-03T14:41:23.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-29T10:42:57.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T10:42:55.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AddExpenseCategory.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddExpenseCategory.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\AddExpenseCategory.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddExpenseCategory.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\AddExpenseCategory.cshtml.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAswGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T07:23:16.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UpdatedExpenseProject.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdatedExpenseProject.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\UpdatedExpenseProject.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdatedExpenseProject.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\UpdatedExpenseProject.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-01T06:39:43.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UpdatedExpenseProject.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdatedExpenseProject.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\UpdatedExpenseProject.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdatedExpenseProject.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\UpdatedExpenseProject.cshtml.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAuwFkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T06:45:13.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ExpenseProject.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\BussinessObject\\ExpenseProject.cs",
+              "RelativeDocumentMoniker": "..\\CoreLayer\\BussinessObject\\ExpenseProject.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\BussinessObject\\ExpenseProject.cs",
+              "RelativeToolTip": "..\\CoreLayer\\BussinessObject\\ExpenseProject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T05:56:32.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DesignationList.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\DesignationList.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\DesignationList.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\DesignationList.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\DesignationList.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T06:19:03.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UpdateDesignation.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateDesignation.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\UpdateDesignation.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateDesignation.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\UpdateDesignation.cshtml.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAArwHYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T06:46:32.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UpdateDepartment.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateDepartment.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\UpdateDepartment.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateDepartment.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\UpdateDepartment.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T18:36:42.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ExpenseCategoryList.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\ExpenseCategoryList.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\ExpenseCategoryList.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\ExpenseCategoryList.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\ExpenseCategoryList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-29T17:56:49.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EmployeeList.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\EmployeeList.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\EmployeeList.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\EmployeeList.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\EmployeeList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-30T12:46:59.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UpdateExpenseCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateExpenseCategory.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\UpdateExpenseCategory.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateExpenseCategory.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\UpdateExpenseCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-30T07:41:34.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ExpenseReportList.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\ExpenseReportList.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\ExpenseReportList.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\ExpenseReportList.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\ExpenseReportList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-01T08:24:03.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UpdateExpenseCategory.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateExpenseCategory.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\UpdateExpenseCategory.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateExpenseCategory.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\UpdateExpenseCategory.cshtml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowEkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T19:22:01.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UpdateEmployee.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateEmployee.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\UpdateEmployee.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateEmployee.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\UpdateEmployee.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-30T15:26:11.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DepartmentList.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\DepartmentList.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\DepartmentList.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\DepartmentList.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\DepartmentList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-30T18:21:10.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Image.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\Image.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\Image.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\Image.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\Image.cshtml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAIA6wDcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T13:07:01.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ExpenseCategoryList.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\ExpenseCategoryList.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\ExpenseCategoryList.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\ExpenseCategoryList.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\ExpenseCategoryList.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T18:16:30.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UpdateEmployee.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateEmployee.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\UpdateEmployee.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateEmployee.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\UpdateEmployee.cshtml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwJcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T15:27:30.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UpdateDepartment.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateDepartment.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\UpdateDepartment.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateDepartment.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\UpdateDepartment.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-30T18:24:51.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AddExpenseProject.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddExpenseProject.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\AddExpenseProject.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddExpenseProject.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\AddExpenseProject.cshtml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwDYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T05:55:17.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Constant.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\CommanFunction\\Constant.cs",
+              "RelativeDocumentMoniker": "CommanFunction\\Constant.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\CommanFunction\\Constant.cs",
+              "RelativeToolTip": "CommanFunction\\Constant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T11:46:21.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UpdateExpenseReport.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateExpenseReport.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\UpdateExpenseReport.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateExpenseReport.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\UpdateExpenseReport.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T08:35:17.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AppCode.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\CommanFunction\\AppCode.cs",
+              "RelativeDocumentMoniker": "CommanFunction\\AppCode.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\CommanFunction\\AppCode.cs",
+              "RelativeToolTip": "CommanFunction\\AppCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T11:33:48.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\CommanFunction\\Helper.cs",
+              "RelativeDocumentMoniker": "CommanFunction\\Helper.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\CommanFunction\\Helper.cs",
+              "RelativeToolTip": "CommanFunction\\Helper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T06:34:17.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ExpenseReportList.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\ExpenseReportList.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\ExpenseReportList.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\ExpenseReportList.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\ExpenseReportList.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T08:28:14.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ExpenseProjectList.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\ExpenseProjectList.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\ExpenseProjectList.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\ExpenseProjectList.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\ExpenseProjectList.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T06:31:46.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "EmployeeList.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\EmployeeList.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\EmployeeList.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\EmployeeList.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\EmployeeList.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T12:49:36.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EmployeeDepartment.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\EmployeeDepartment.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\EmployeeDepartment.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\EmployeeDepartment.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\EmployeeDepartment.cshtml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwDkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T06:19:05.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DepartmentList.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\DepartmentList.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\DepartmentList.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\DepartmentList.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\DepartmentList.cshtml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T06:19:01.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AddExpenseReport.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddExpenseReport.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Employee\\AddExpenseReport.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddExpenseReport.cshtml.cs",
+              "RelativeToolTip": "Pages\\Employee\\AddExpenseReport.cshtml.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAASwDcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T08:13:11.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AddExpenseProject.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddExpenseProject.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\AddExpenseProject.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddExpenseProject.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\AddExpenseProject.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-01T05:54:49.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AddExpenseCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddExpenseCategory.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\AddExpenseCategory.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddExpenseCategory.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\AddExpenseCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-29T10:37:33.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "nlog.config",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\nlog.config",
+              "RelativeDocumentMoniker": "nlog.config",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\nlog.config",
+              "RelativeToolTip": "nlog.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-29T16:34:17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "UpdateExpenseReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateExpenseReport.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\UpdateExpenseReport.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateExpenseReport.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\UpdateExpenseReport.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-01T08:32:32.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "DesignationList.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\DesignationList.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\DesignationList.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\DesignationList.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\DesignationList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-01T06:31:23.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ExpenseProjectList.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\ExpenseProjectList.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\ExpenseProjectList.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\ExpenseProjectList.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\ExpenseProjectList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-01T06:31:05.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "UpdateDesignation.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateDesignation.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\UpdateDesignation.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\UpdateDesignation.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\UpdateDesignation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-01T06:44:40.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "EmployeeDepartment.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\EmployeeDepartment.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\EmployeeDepartment.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\EmployeeDepartment.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\EmployeeDepartment.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-06T04:37:04.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "AddExpenseReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddExpenseReport.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\AddExpenseReport.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\AddExpenseReport.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\AddExpenseReport.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-01T08:13:37.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\BussinessObject\\Department.cs",
+              "RelativeDocumentMoniker": "..\\CoreLayer\\BussinessObject\\Department.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\BussinessObject\\Department.cs",
+              "RelativeToolTip": "..\\CoreLayer\\BussinessObject\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T17:57:56.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Constant.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\ProjectServiceLayer\\Constant.cs",
+              "RelativeDocumentMoniker": "..\\ProjectServiceLayer\\Constant.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\ProjectServiceLayer\\Constant.cs",
+              "RelativeToolTip": "..\\ProjectServiceLayer\\Constant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T11:29:00.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\CommanFunction\\AuditLog.cs",
+              "RelativeDocumentMoniker": "CommanFunction\\AuditLog.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\CommanFunction\\AuditLog.cs",
+              "RelativeToolTip": "CommanFunction\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T06:39:57.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "EmployeeInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\BussinessObject\\EmployeeInfo.cs",
+              "RelativeDocumentMoniker": "..\\CoreLayer\\BussinessObject\\EmployeeInfo.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\BussinessObject\\EmployeeInfo.cs",
+              "RelativeToolTip": "..\\CoreLayer\\BussinessObject\\EmployeeInfo.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA5wB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T13:56:07.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Employees.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\BussinessObject\\Employees.cs",
+              "RelativeDocumentMoniker": "..\\CoreLayer\\BussinessObject\\Employees.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\BussinessObject\\Employees.cs",
+              "RelativeToolTip": "..\\CoreLayer\\BussinessObject\\Employees.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T11:38:13.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-05-03T14:59:39.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ProjectServiceLayer.csproj",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\ProjectServiceLayer\\ProjectServiceLayer.csproj",
+              "RelativeDocumentMoniker": "..\\ProjectServiceLayer\\ProjectServiceLayer.csproj",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\ProjectServiceLayer\\ProjectServiceLayer.csproj",
+              "RelativeToolTip": "..\\ProjectServiceLayer\\ProjectServiceLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-29T18:08:26.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T13:44:44.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Expense Management.csproj",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Expense Management.csproj",
+              "RelativeDocumentMoniker": "Expense Management.csproj",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Expense Management.csproj",
+              "RelativeToolTip": "Expense Management.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-29T10:36:15.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "BussinessObject.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\BussinessObject\\BussinessObject.cs",
+              "RelativeDocumentMoniker": "..\\CoreLayer\\BussinessObject\\BussinessObject.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\BussinessObject\\BussinessObject.cs",
+              "RelativeToolTip": "..\\CoreLayer\\BussinessObject\\BussinessObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T08:38:22.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "IDataService.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\Service\\IDataService.cs",
+              "RelativeDocumentMoniker": "..\\CoreLayer\\Service\\IDataService.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\Service\\IDataService.cs",
+              "RelativeToolTip": "..\\CoreLayer\\Service\\IDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T12:31:51.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-29T16:17:06.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "BaseModel.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\BaseModel.cs",
+              "RelativeDocumentMoniker": "Pages\\BaseModel.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\BaseModel.cs",
+              "RelativeToolTip": "Pages\\BaseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T16:48:05.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "OperationalResult.cs",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\OperationalResult.cs",
+              "RelativeDocumentMoniker": "..\\CoreLayer\\OperationalResult.cs",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\CoreLayer\\OperationalResult.cs",
+              "RelativeToolTip": "..\\CoreLayer\\OperationalResult.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T10:40:29.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Image.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\Image.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Employee\\Image.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Employee\\Image.cshtml",
+              "RelativeToolTip": "Pages\\Employee\\Image.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-30T13:06:23.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-30T10:49:37.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-30T14:28:39.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Pages\\Error.cshtml",
+              "RelativeToolTip": "Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-30T06:43:04.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Expense Management",
+              "DocumentMoniker": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Expense Management.csproj",
+              "RelativeDocumentMoniker": "Expense Management.csproj",
+              "ToolTip": "C:\\Users\\Jyoti\\Downloads\\Help\\Expense Management\\Expense Management.csproj",
+              "RelativeToolTip": "Expense Management.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-29T18:08:19.624Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
